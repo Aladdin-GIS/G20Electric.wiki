@@ -1,1 +1,1 @@
-Welcome to the G20Electric wiki!
+此文档为G20保供电接口说明文档
